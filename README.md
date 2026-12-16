@@ -81,7 +81,8 @@ Waveform.
 • Export the waveform by selecting File > Export > Waveform and save it as
 .png or .pdf.
 Output:
-<img width="2720" height="1530" alt="dividee" src="https://github.com/user-attachments/assets/350f1417-41e8-49f3-b7db-760803d39a70" />
+<img width="1600" height="820" alt="image" src="https://github.com/user-attachments/assets/7430a3d0-e67c-4e6b-9bc8-60d04064ac3b" />
+
 
 ## Conclusion:
 • A 4-bit binary divider was successfully designed and simulated using
